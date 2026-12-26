@@ -98,9 +98,9 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/nalar-studio/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Nalar Studio</b></a><br><i>A canvas that turns data into a decision, step by step.</i><br><br>Link steps such as filter, compare and forecast, see how sure each result is, and send it for sign-off. Works with your own CSV files.<br><br>
 <a href="https://yonaa.github.io/nalar-studio/">Open demo</a> · <a href="https://github.com/yonaa/nalar-studio">Code</a><br clear="left"></p>
 
-<p><a href="https://yonaa.github.io/convex-ts/"><img align="left" src="shots/convex-ts.webp" alt="Screenshot of Convex" width="400"></a>
-<a href="https://yonaa.github.io/convex-ts/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Convex</b></a><br><i>A TV audience explorer.</i><br><br>Compare stations, programs and audience groups over time, from yearly trends down to a single minute.<br><br>
-<a href="https://yonaa.github.io/convex-ts/">Open demo</a> · <a href="https://github.com/yonaa/convex-ts">Code</a><br clear="left"></p>
+<p><a href="https://yonaa.github.io/tayang/"><img align="left" src="shots/tayang.webp" alt="Screenshot of Tayang" width="400"></a>
+<a href="https://yonaa.github.io/tayang/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Tayang</b></a><br><i>A TV audience explorer.</i><br><br>Compare stations, programs and audience groups over time, from yearly trends down to a single minute.<br><br>
+<a href="https://yonaa.github.io/tayang/">Open demo</a> · <a href="https://github.com/yonaa/tayang">Code</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/risk-register/"><img align="left" src="shots/risk-register.webp" alt="Screenshot of Risk Register" width="400"></a>
 <a href="https://yonaa.github.io/risk-register/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Risk Register</b></a><br><i>What could go wrong, and who is doing something about it.</i><br><br>Score each risk, plan actions month by month, and get a warning when a reading passes its limit. English and Indonesian.<br><br>
