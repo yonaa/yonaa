@@ -27,7 +27,7 @@ The business demos use fictional companies, people and numbers.
 ## Sales and buying
 
 <p><a href="https://yonaa.github.io/promo-lens/"><img align="left" src="shots/promo-lens.webp" alt="Screenshot of Promo Lens" width="400"></a>
-<a href="https://yonaa.github.io/promo-lens/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Promo Lens</b></a><br><i>Did the promo work, and did it make money?</i><br><br>See what each sale earned after discounts and costs, by product, day and store area. Then plan the next one with a different discount.<br><br>
+<a href="https://yonaa.github.io/promo-lens/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Promo Lens</b></a><br><i>Did the promo work, and did it make money? English and Indonesian.</i><br><br>See what each sale earned after discounts and costs, by product, day and store area. Then plan the next one with a different discount.<br><br>
 <a href="https://yonaa.github.io/promo-lens/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/gaid/"><img align="left" src="shots/gaid.webp" alt="Screenshot of Gaid" width="400"></a>
@@ -75,7 +75,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/selisik/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/nalar-studio/"><img align="left" src="shots/nalar-studio.webp" alt="Screenshot of Nalar Studio" width="400"></a>
-<a href="https://yonaa.github.io/nalar-studio/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Nalar Studio</b></a><br><i>A canvas that turns data into a decision, step by step.</i><br><br>Link steps such as filter, compare and forecast, see how sure each result is, and send it for sign-off. Works with your own CSV files.<br><br>
+<a href="https://yonaa.github.io/nalar-studio/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Nalar Studio</b></a><br><i>A canvas that turns data into a decision, step by step. English and Indonesian.</i><br><br>Link steps such as filter, compare and forecast, see how sure each result is, and send it for sign-off. Works with your own CSV files.<br><br>
 <a href="https://yonaa.github.io/nalar-studio/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/tayang/"><img align="left" src="shots/tayang.webp" alt="Screenshot of Tayang" width="400"></a>
