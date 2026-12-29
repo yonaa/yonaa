@@ -23,7 +23,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/pit-flow/">Open demo</a> · <a href="https://github.com/yonaa/pit-flow">Code</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/alur-kerja/"><img align="left" src="shots/alur-kerja.webp" alt="Screenshot of AlurKerja" width="400"></a>
-<a href="https://yonaa.github.io/alur-kerja/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>AlurKerja</b></a><br><i>A queue simulator for warehouses, clinics and factories. In Indonesian.</i><br><br>See where work waits longest, change people, places or rules, and compare two plans. You can also build your own field.<br><br>
+<a href="https://yonaa.github.io/alur-kerja/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>AlurKerja</b></a><br><i>A queue simulator for warehouses, clinics and factories. English and Indonesian.</i><br><br>See where work waits longest, change people, places or rules, and compare two plans. You can also build your own field.<br><br>
 <a href="https://yonaa.github.io/alur-kerja/">Open demo</a> · <a href="https://github.com/yonaa/alur-kerja">Code</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/dapur-raya/"><img align="left" src="shots/dapur-raya.webp" alt="Screenshot of Dapur Raya" width="400"></a>
