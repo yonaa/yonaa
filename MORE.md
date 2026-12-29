@@ -45,11 +45,11 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/time-blocking/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/kelana/"><img align="left" src="shots/kelana.webp" alt="Screenshot of Kelana" width="400"></a>
-<a href="https://yonaa.github.io/kelana/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kelana</b></a><br><i>Travelling staff exams that survive a lost connection. In Indonesian.</i><br><br>Plan the exam kits and sessions, try the timed test yourself, cut the internet halfway, and see which depot needs training.<br><br>
+<a href="https://yonaa.github.io/kelana/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kelana</b></a><br><i>Travelling staff exams that survive a lost connection. English and Indonesian.</i><br><br>Plan the exam kits and sessions, try the timed test yourself, cut the internet halfway, and see which depot needs training.<br><br>
 <a href="https://yonaa.github.io/kelana/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/silabus/"><img align="left" src="shots/silabus.webp" alt="Screenshot of Silabus" width="400"></a>
-<a href="https://yonaa.github.io/silabus/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Silabus</b></a><br><i>Company training courses, from proposal to published. In Indonesian.</i><br><br>Approve or return a curriculum, compare it with the last version, and see which step is slow and which course will open late.<br><br>
+<a href="https://yonaa.github.io/silabus/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Silabus</b></a><br><i>Company training courses, from proposal to published. English and Indonesian.</i><br><br>Approve or return a curriculum, compare it with the last version, and see which step is slow and which course will open late.<br><br>
 <a href="https://yonaa.github.io/silabus/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/lakon/"><img align="left" src="shots/lakon.webp" alt="Screenshot of Lakon" width="400"></a>
