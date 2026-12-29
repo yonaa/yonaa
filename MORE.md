@@ -31,7 +31,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/promo-lens/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/gaid/"><img align="left" src="shots/gaid.webp" alt="Screenshot of Gaid" width="400"></a>
-<a href="https://yonaa.github.io/gaid/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Gaid</b></a><br><i>A Yogyakarta trip planner that travel agents can send as an offer. In Indonesian.</i><br><br>Pick places and it builds each day around opening hours and travel time. Agents add their price and share a link.<br><br>
+<a href="https://yonaa.github.io/gaid/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Gaid</b></a><br><i>A Yogyakarta trip planner that travel agents can send as an offer. English and Indonesian.</i><br><br>Pick places and it builds each day around opening hours and travel time. Agents add their price and share a link.<br><br>
 <a href="https://yonaa.github.io/gaid/">Open demo</a><br clear="left"></p>
 
 ## Staff and training
@@ -41,7 +41,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/careers-portal/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/time-blocking/"><img align="left" src="shots/time-blocking.webp" alt="Screenshot of Time Blocking" width="400"></a>
-<a href="https://yonaa.github.io/time-blocking/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Time Blocking</b></a><br><i>A calendar that plans your week around focus time.</i><br><br>See planned against actual hours, spot clashing meetings, and let an assistant suggest a better slot. It asks before it moves anything.<br><br>
+<a href="https://yonaa.github.io/time-blocking/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Time Blocking</b></a><br><i>A calendar that plans your week around focus time. English and Indonesian.</i><br><br>See planned against actual hours, spot clashing meetings, and let an assistant suggest a better slot. It asks before it moves anything.<br><br>
 <a href="https://yonaa.github.io/time-blocking/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/kelana/"><img align="left" src="shots/kelana.webp" alt="Screenshot of Kelana" width="400"></a>
