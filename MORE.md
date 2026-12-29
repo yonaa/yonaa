@@ -21,7 +21,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/pit-flow/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/sld-review/"><img align="left" src="shots/sld-review.webp" alt="Screenshot of SLD Review" width="400"></a>
-<a href="https://yonaa.github.io/sld-review/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>SLD Review</b></a><br><i>A review tool for an AI that reads electrical single-line diagrams.</i><br><br>Check each symbol it found, correct mistakes, and see how accurate the model is for every symbol type.<br><br>
+<a href="https://yonaa.github.io/sld-review/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>SLD Review</b></a><br><i>A review tool for an AI that reads electrical single-line diagrams. English and Indonesian.</i><br><br>Check each symbol it found, correct mistakes, and see how accurate the model is for every symbol type.<br><br>
 <a href="https://yonaa.github.io/sld-review/">Open demo</a><br clear="left"></p>
 
 ## Sales and buying
@@ -79,7 +79,7 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/nalar-studio/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/tayang/"><img align="left" src="shots/tayang.webp" alt="Screenshot of Tayang" width="400"></a>
-<a href="https://yonaa.github.io/tayang/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Tayang</b></a><br><i>A TV audience explorer.</i><br><br>Compare stations, programs and audience groups over time, from yearly trends down to a single minute.<br><br>
+<a href="https://yonaa.github.io/tayang/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Tayang</b></a><br><i>A TV audience explorer. English and Indonesian.</i><br><br>Compare stations, programs and audience groups over time, from yearly trends down to a single minute.<br><br>
 <a href="https://yonaa.github.io/tayang/">Open demo</a><br clear="left"></p>
 
 ## Science
