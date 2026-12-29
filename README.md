@@ -44,8 +44,8 @@ The demos use fictional companies, people and numbers.
 
 ## Finding causes and making decisions
 
-<p><a href="https://yonaa.github.io/flowos-radial/"><img align="left" src="shots/flowos-radial.webp" alt="Screenshot of FlowOS radial" width="400"></a>
-<a href="https://yonaa.github.io/flowos-radial/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>FlowOS radial</b></a><br><i>A map that follows a missed target down to its root cause.</i><br><br>Start at a holding company, click the biggest cause at each step, then try out how much closing a gap would help. You can also view it as different roles.<br><br>
+<p><a href="https://yonaa.github.io/flowos-radial/"><img align="left" src="shots/flowos-radial.webp" alt="Screenshot of Urai" width="400"></a>
+<a href="https://yonaa.github.io/flowos-radial/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Urai</b></a><br><i>A map that follows a missed target down to its root cause.</i><br><br>Start at a holding company, click the biggest cause at each step, then try out how much closing a gap would help. You can also view it as different roles.<br><br>
 <a href="https://yonaa.github.io/flowos-radial/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/risk-register/"><img align="left" src="shots/risk-register.webp" alt="Screenshot of Risk Register" width="400"></a>
@@ -53,7 +53,7 @@ The demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/risk-register/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/akar-map/"><img align="left" src="shots/akar-map.webp" alt="Screenshot of Akar Map" width="400"></a>
-<a href="https://yonaa.github.io/akar-map/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Akar Map</b></a><br><i>The same idea as FlowOS radial, but for your own Excel or CSV file.</i><br><br>Drop in a file to see which region, product or metric the gap comes from. The file stays in your browser.<br><br>
+<a href="https://yonaa.github.io/akar-map/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Akar Map</b></a><br><i>The same idea as Urai, but for your own Excel or CSV file.</i><br><br>Drop in a file to see which region, product or metric the gap comes from. The file stays in your browser.<br><br>
 <a href="https://yonaa.github.io/akar-map/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/simpul/"><img align="left" src="shots/simpul.webp" alt="Screenshot of Simpul" width="400"></a>
