@@ -29,7 +29,7 @@ The demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/order-portal/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/eproc-portal/"><img align="left" src="shots/eproc-portal.webp" alt="Screenshot of eProcurement" width="400"></a>
-<a href="https://yonaa.github.io/eproc-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>eProcurement</b></a><br><i>A buying tool that compares vendor offers side by side.</i><br><br>Follow each purchase from request to award, score the offers, and keep the reason one vendor won.<br><br>
+<a href="https://yonaa.github.io/eproc-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>eProcurement</b></a><br><i>A buying tool that compares vendor offers side by side. English and Indonesian.</i><br><br>Follow each purchase from request to award, score the offers, and keep the reason one vendor won.<br><br>
 <a href="https://yonaa.github.io/eproc-portal/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/vendor-portal/"><img align="left" src="shots/vendor-portal.webp" alt="Screenshot of Vendor portal" width="400"></a>
@@ -39,7 +39,7 @@ The demos use fictional companies, people and numbers.
 ## Staff and training
 
 <p><a href="https://yonaa.github.io/hris-portal/"><img align="left" src="shots/hris-portal.webp" alt="Screenshot of Kalandra People" width="400"></a>
-<a href="https://yonaa.github.io/hris-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kalandra People</b></a><br><i>HR self-service for staff and managers.</i><br><br>Clock in, ask for leave, claim expenses and read payslips. Managers approve requests in one place.<br><br>
+<a href="https://yonaa.github.io/hris-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kalandra People</b></a><br><i>HR self-service for staff and managers. English and Indonesian.</i><br><br>Clock in, ask for leave, claim expenses and read payslips. Managers approve requests in one place.<br><br>
 <a href="https://yonaa.github.io/hris-portal/">Open demo</a><br clear="left"></p>
 
 ## Finding causes and making decisions
