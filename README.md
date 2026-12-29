@@ -1,6 +1,6 @@
 # Projects by yonaa
 
-11 clickable demos you can open in the browser. No install, no sign-up. Click a picture to try one, or **Code** to see how it is built.
+10 clickable demos you can open in the browser. No install, no sign-up. Click a picture to try one, or **Code** to see how it is built.
 
 The demos use fictional companies, people and numbers.
 
@@ -13,10 +13,6 @@ The demos use fictional companies, people and numbers.
 <p><a href="https://yonaa.github.io/armada/"><img align="left" src="shots/armada.webp" alt="Screenshot of Armada" width="400"></a>
 <a href="https://yonaa.github.io/armada/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Armada</b></a><br><i>A readiness and schedule dashboard for a transport company. In Indonesian.</i><br><br>See which buses, trucks, ships and planes are ready, what is broken, and whether planned departures can be met.<br><br>
 <a href="https://yonaa.github.io/armada/">Open demo</a> · <a href="https://github.com/yonaa/armada">Code</a><br clear="left"></p>
-
-<p><a href="https://yonaa.github.io/naik-cetak/"><img align="left" src="shots/naik-cetak.webp" alt="Screenshot of NaikCetak" width="400"></a>
-<a href="https://yonaa.github.io/naik-cetak/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>NaikCetak</b></a><br><i>A production planner for a print shop. English and Indonesian.</i><br><br>Quote a job, compare digital with offset, and get a finish date from the real machine load. Customers approve the proof on their own page.<br><br>
-<a href="https://yonaa.github.io/naik-cetak/">Open demo</a> · <a href="https://github.com/yonaa/naik-cetak">Code</a><br clear="left"></p>
 
 ## Sales and buying
 
