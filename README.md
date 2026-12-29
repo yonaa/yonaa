@@ -1,6 +1,6 @@
 # Projects by yonaa
 
-10 clickable demos you can open in the browser. No install, no sign-up. Click a picture to try one, or **Code** to see how it is built.
+11 clickable demos you can open in the browser. No install, no sign-up. Click a picture to try one, or **Code** to see how it is built.
 
 The demos use fictional companies, people and numbers.
 
@@ -13,6 +13,10 @@ The demos use fictional companies, people and numbers.
 <p><a href="https://yonaa.github.io/armada/"><img align="left" src="shots/armada.webp" alt="Screenshot of Armada" width="400"></a>
 <a href="https://yonaa.github.io/armada/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Armada</b></a><br><i>A readiness and schedule dashboard for a transport company. In Indonesian.</i><br><br>See which buses, trucks, ships and planes are ready, what is broken, and whether planned departures can be met.<br><br>
 <a href="https://yonaa.github.io/armada/">Open demo</a> · <a href="https://github.com/yonaa/armada">Code</a><br clear="left"></p>
+
+<p><a href="https://yonaa.github.io/tepati/"><img align="left" src="shots/tepati.webp" alt="Screenshot of Tepati" width="400"></a>
+<a href="https://yonaa.github.io/tepati/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Tepati</b></a><br><i>A schedule for a workshop that works to order. English and Indonesian.</i><br><br>See which orders will be late and why. Compare the fixes, with their cost and the orders they delay, before you choose one.<br><br>
+<a href="https://yonaa.github.io/tepati/">Open demo</a> · <a href="https://github.com/yonaa/tepati">Code</a><br clear="left"></p>
 
 ## Sales and buying
 
