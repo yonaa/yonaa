@@ -1,6 +1,6 @@
 # More demos
 
-20 more demos, for narrower needs. [Back to the main demos](README.md)
+22 more demos, for narrower needs. [Back to the main demos](README.md)
 
 The business demos use fictional companies, people and numbers.
 
@@ -34,6 +34,10 @@ The business demos use fictional companies, people and numbers.
 <a href="https://yonaa.github.io/gaid/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Gaid</b></a><br><i>A Yogyakarta trip planner that travel agents can send as an offer. English and Indonesian.</i><br><br>Pick places and it builds each day around opening hours and travel time. Agents add their price and share a link.<br><br>
 <a href="https://yonaa.github.io/gaid/">Open demo</a><br clear="left"></p>
 
+<p><a href="https://yonaa.github.io/jamuan/"><img align="left" src="shots/jamuan.webp" alt="Screenshot of Jamuan" width="400"></a>
+<a href="https://yonaa.github.io/jamuan/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Jamuan</b></a><br><i>Event pricing for restaurants. English and Indonesian.</i><br><br>Compare each event request with what the room usually sells, send an offer the customer can answer by phone, and get the cooking schedule and shopping list.<br><br>
+<a href="https://yonaa.github.io/jamuan/">Open demo</a><br clear="left"></p>
+
 ## Staff and training
 
 <p><a href="https://yonaa.github.io/careers-portal/"><img align="left" src="shots/careers-portal.webp" alt="Screenshot of Careers portal" width="400"></a>
@@ -51,6 +55,10 @@ The business demos use fictional companies, people and numbers.
 <p><a href="https://yonaa.github.io/silabus/"><img align="left" src="shots/silabus.webp" alt="Screenshot of Silabus" width="400"></a>
 <a href="https://yonaa.github.io/silabus/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Silabus</b></a><br><i>Company training courses, from proposal to published. English and Indonesian.</i><br><br>Approve or return a curriculum, compare it with the last version, and see which step is slow and which course will open late.<br><br>
 <a href="https://yonaa.github.io/silabus/">Open demo</a><br clear="left"></p>
+
+<p><a href="https://yonaa.github.io/rekanan-studio/"><img align="left" src="shots/rekanan-studio.webp" alt="Screenshot of Rekanan Studio" width="400"></a>
+<a href="https://yonaa.github.io/rekanan-studio/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Rekanan Studio</b></a><br><i>Freelancers by job, for small creative studios. English and Indonesian.</i><br><br>See which job has nobody on it, who is free and what the studio keeps. Send an offer, count revisions and pay on time.<br><br>
+<a href="https://yonaa.github.io/rekanan-studio/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/lakon/"><img align="left" src="shots/lakon.webp" alt="Screenshot of Lakon" width="400"></a>
 <a href="https://yonaa.github.io/lakon/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Lakon</b></a><br><i>Video auditions from a single link. In Indonesian.</i><br><br>Actors practise and record with a scrolling script. The casting team scores every take on the same four points.<br><br>
