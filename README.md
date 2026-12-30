@@ -39,7 +39,7 @@ The demos use fictional companies, people and numbers.
 ## Staff and training
 
 <p><a href="https://yonaa.github.io/hris-portal/"><img align="left" src="shots/hris-portal.webp" alt="Screenshot of Kalandra People" width="400"></a>
-<a href="https://yonaa.github.io/hris-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kalandra People</b></a><br><i>HR self-service for staff and managers. English and Indonesian.</i><br><br>Clock in, ask for leave, claim expenses and read payslips. Managers approve requests in one place.<br><br>
+<a href="https://yonaa.github.io/hris-portal/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Kalandra People</b></a><br><i>One HR system with two sides: a phone app for staff and a live map for the company. English and Indonesian.</i><br><br><b>Staff</b> clock in, ask for leave, claim expenses and read payslips. Managers approve requests in one place.<br><br><b>The company</b> sees who is at which office, who works from home and who has not clocked in. It can replay a past day, compare attendance by team, and open the record of each employee. A clock-in on the phone shows up on the map at once.<br><br>
 <a href="https://yonaa.github.io/hris-portal/">Open demo</a><br clear="left"></p>
 
 ## Finding causes and making decisions
