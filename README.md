@@ -11,7 +11,7 @@ The demos use fictional companies, people and numbers.
 ## Operations and field work
 
 <p><a href="https://yonaa.github.io/armada/"><img align="left" src="shots/armada.webp" alt="Screenshot of Armada" width="400"></a>
-<a href="https://yonaa.github.io/armada/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Armada</b></a><br><i>A readiness and schedule dashboard for a transport company. In Indonesian.</i><br><br>See which buses, trucks, ships and planes are ready, what is broken, and whether planned departures can be met.<br><br>
+<a href="https://yonaa.github.io/armada/"><img src="shots/space.svg" alt="" width="280" height="6"><br><b>Armada</b></a><br><i>A readiness and schedule dashboard for a transport company. English and Indonesian.</i><br><br>See which buses, trucks, ships and planes are ready, what is broken, and whether planned departures can be met.<br><br>
 <a href="https://yonaa.github.io/armada/">Open demo</a><br clear="left"></p>
 
 <p><a href="https://yonaa.github.io/tepati/"><img align="left" src="shots/tepati.webp" alt="Screenshot of Tepati" width="400"></a>
